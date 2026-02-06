@@ -1,0 +1,39 @@
+# Python virtual environments
+.venv/
+.venv310/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs / editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Model training artifacts (optional – keep if you want them versioned)
+# *.joblib
+# *.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Coverage / test artifacts
+.coverage
+htmlcov/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
